@@ -8,7 +8,7 @@
     "start": "react-native start"
   },
   "dependencies": {
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-native": "0.88.1",
     "@react-native-async-storage/async-storage": "^2.2.0",
     "@react-navigation/native": "^7.5.1",
