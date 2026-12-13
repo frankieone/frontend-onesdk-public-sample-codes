@@ -11,6 +11,7 @@ overrides:
   # npm's nested override reaches node-forge anywhere under react-scripts; pnpm's 'a>b' only matches direct dependencies.
   'node-forge@<1.4.2': '^1.4.2'
   '@frankieone/one-sdk@1.7.6>axios': '^0.34.0'
+  'websocket-driver@<0.8.3': '^0.8.3'
 # Build scripts: none are needed; every package below ships prebuilt binaries or only prints a banner.
 allowBuilds:
   'core-js': false

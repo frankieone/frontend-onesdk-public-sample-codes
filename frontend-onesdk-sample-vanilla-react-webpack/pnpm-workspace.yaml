@@ -8,6 +8,7 @@ minimumReleaseAgeExclude:
 # and run `npm install` rely on package.json's copy.
 overrides:
   '@frankieone/one-sdk@1.7.6>axios': '^0.34.0'
+  'websocket-driver@<0.8.3': '^0.8.3'
 # Build scripts: none are needed; every package below ships prebuilt binaries or only prints a banner.
 allowBuilds:
   'es5-ext': false
