@@ -42,7 +42,7 @@
       "node-forge": "^1.4.2"
     },
     "@frankieone/one-sdk@1.7.6": {
-      "axios": "^0.34.0"
+      "axios": "^0.35.0"
     },
     "websocket-driver@<0.8.3": "^0.8.3"
   },

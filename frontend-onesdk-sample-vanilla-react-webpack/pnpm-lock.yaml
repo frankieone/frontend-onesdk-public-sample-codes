@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@frankieone/one-sdk@1.7.6>axios': ^0.34.0
+  '@frankieone/one-sdk@1.7.6>axios': ^0.35.0
   websocket-driver@<0.8.3: ^0.8.3
 
 importers:
@@ -1216,8 +1216,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@0.34.0:
-    resolution: {integrity: sha512-CkOmqy7BaT4VC9+wRUmSM3LVwCkKK3UYc7koEqIHWRpOTJypwdNctaVOgnOjhHP3599Ubq2K8KqYwfC7c8NdPQ==}
+  axios@0.35.0:
+    resolution: {integrity: sha512-nIDzOGsDEAQZot5aP5ZZ6y/GRDv8woMaDJMab/VxlZIRw0OG6GPbkAMca55+AO1JgvRZquh5pp+RjzBDt0N2fQ==}
 
   babel-loader@9.2.1:
     resolution: {integrity: sha512-fqe8naHt46e0yIdkjUZYqddSXfej3AHajX+CSO5X7oy0EmPc6o5Xh+RClNoHjnieWz9AW4kZxW9yyFMhVB1QLA==}
@@ -3808,7 +3808,7 @@ snapshots:
       '@reduxjs/toolkit': 2.15.0(react-redux@9.3.1(react@18.3.1)(redux@5.0.1))(react@18.3.1)
       '@testing-library/jest-dom': 5.17.0
       '@types/googlemaps': 3.43.3
-      axios: 0.34.0(debug@4.4.3(supports-color@8.1.1))
+      axios: 0.35.0(debug@4.4.3(supports-color@8.1.1))
       base-64: 1.0.0
       clsx: 2.1.1
       convert-hex: 0.1.0
@@ -4523,7 +4523,7 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@0.34.0(debug@4.4.3(supports-color@8.1.1)):
+  axios@0.35.0(debug@4.4.3(supports-color@8.1.1)):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@8.1.1))
       form-data: 4.0.6

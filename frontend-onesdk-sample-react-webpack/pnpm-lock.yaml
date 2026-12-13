@@ -7,7 +7,7 @@ settings:
 overrides:
   react-scripts>typescript: ^5
   node-forge@<1.4.2: ^1.4.2
-  '@frankieone/one-sdk@1.7.6>axios': ^0.34.0
+  '@frankieone/one-sdk@1.7.6>axios': ^0.35.0
   websocket-driver@<0.8.3: ^0.8.3
 
 importers:
@@ -1702,8 +1702,8 @@ packages:
     resolution: {integrity: sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==}
     engines: {node: '>=4'}
 
-  axios@0.34.0:
-    resolution: {integrity: sha512-CkOmqy7BaT4VC9+wRUmSM3LVwCkKK3UYc7koEqIHWRpOTJypwdNctaVOgnOjhHP3599Ubq2K8KqYwfC7c8NdPQ==}
+  axios@0.35.0:
+    resolution: {integrity: sha512-nIDzOGsDEAQZot5aP5ZZ6y/GRDv8woMaDJMab/VxlZIRw0OG6GPbkAMca55+AO1JgvRZquh5pp+RjzBDt0N2fQ==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -6903,7 +6903,7 @@ snapshots:
       '@reduxjs/toolkit': 2.15.0(@types/react@18.3.31)(react-redux@9.3.1(@types/react@18.3.31)(react@18.3.1)(redux@5.0.1))(react@18.3.1)
       '@testing-library/jest-dom': 5.17.0
       '@types/googlemaps': 3.43.3
-      axios: 0.34.0(debug@4.4.3(supports-color@8.1.1))
+      axios: 0.35.0(debug@4.4.3(supports-color@8.1.1))
       base-64: 1.0.0
       clsx: 2.1.1
       convert-hex: 0.1.0
@@ -7983,7 +7983,7 @@ snapshots:
 
   axe-core@4.14.1: {}
 
-  axios@0.34.0(debug@4.4.3(supports-color@8.1.1)):
+  axios@0.35.0(debug@4.4.3(supports-color@8.1.1)):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@8.1.1))
       form-data: 4.0.6
