@@ -7,9 +7,6 @@ minimumReleaseAgeExclude:
 # Keep in step with "overrides" in package.json: npm ignores this file, and customers who copy this sample
 # and run `npm install` rely on package.json's copy.
 overrides:
-  'react-scripts>typescript': '^5'
-  # npm's nested override reaches node-forge anywhere under react-scripts; pnpm's 'a>b' only matches direct dependencies.
-  'node-forge@<1.4.2': '^1.4.2'
   '@frankieone/one-sdk@1.7.6>axios': '^0.35.0'
   'websocket-driver@<0.8.3': '^0.8.3'
 # Build scripts: none are needed; every package below ships prebuilt binaries or only prints a banner.

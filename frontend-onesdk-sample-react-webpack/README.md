@@ -1,7 +1,8 @@
 # Initialize the project
 
-WARNING react-script is not maintained thus, it does not satisfy typescript requirement for oneSDK.
-if you still want to use react-script + oneSDK do <code>npm install --force</code>
+This sample builds with plain webpack 5 (see `webpack.config.js`). It used to use `react-scripts`
+(Create React App), which is no longer maintained and pinned build tools with known vulnerabilities.
+The commands and `REACT_APP_*` variables work as before.
 
 > [!WARNING]
 > **Local development only: never put your API key in a browser or app.**
@@ -12,11 +13,6 @@ if you still want to use react-script + oneSDK do <code>npm install --force</cod
 
 <!-- onesdk-key-warning -->
 
-react-script used typescript version is 4
-oneSDK is on 5+
-
-ts 5 introduces <code>satsifies</code> which is used in oneSDK package
-
 # .ENV credential
 
 create <code>.env</code> file in the root directory of the repo
@@ -25,14 +21,17 @@ fill out the required credentials with the credentials acquired from frankie one
 
 # Start the project
 
-
-to start the project in dev mode
+to start the project in dev mode (http://localhost:3000)
 <code>npm start</code>
 
-to start the production build
-<code>npm install -g serve</code>
-<code>serve -s build</code>
+to build for production into `build/` and serve it
+<code>npm run build</code>
+<code>npx serve -s build</code>
 
+Environment variables: only variables whose names start with `REACT_APP_` reach the app, read from the
+shell or from `.env.<mode>.local`, `.env.local`, `.env.<mode>` and `.env` (first match wins; `<mode>` is
+`development` for `npm start` and `production` for `npm run build`), as with Create React App. Set
+`PUBLIC_URL` to serve the build from a sub-path. Node.js 20.12 or later is required.
 
 ## Package manager
 
