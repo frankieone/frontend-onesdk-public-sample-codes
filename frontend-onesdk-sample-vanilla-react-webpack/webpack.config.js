@@ -31,6 +31,13 @@ module.exports = {
         test: /\.svg$/,
         use: ['@svgr/webpack'],
       },
+      {
+        // @frankieone/one-sdk's ESM build uses extensionless relative imports (for example './window'
+        // and '..'), which webpack 5 rejects under strict ESM resolution. Relaxing fully-specified
+        // resolution for JavaScript is the documented consumer-side workaround.
+        test: /\.m?js$/,
+        resolve: { fullySpecified: false },
+      },
     ],
   },
   resolve: {
