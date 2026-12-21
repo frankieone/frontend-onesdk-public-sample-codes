@@ -31,7 +31,7 @@ to build for production into `build/` and serve it
 Environment variables: only variables whose names start with `REACT_APP_` reach the app, read from the
 shell or from `.env.<mode>.local`, `.env.local`, `.env.<mode>` and `.env` (first match wins; `<mode>` is
 `development` for `npm start` and `production` for `npm run build`), as with Create React App. Set
-`PUBLIC_URL` to serve the build from a sub-path. Node.js 20.12 or later is required.
+`PUBLIC_URL` to serve the build from a sub-path. Node.js 22.12 or later is required (sanitize-html, pulled in by the OneSDK, needs it).
 
 ## Package manager
 
