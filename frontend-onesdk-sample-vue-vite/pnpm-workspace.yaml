@@ -8,3 +8,5 @@ minimumReleaseAgeExclude:
 allowBuilds:
   'es5-ext': false
   'esbuild': false
+overrides:
+  'flatted@<3.6.1': '^3.6.1'
