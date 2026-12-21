@@ -11,7 +11,7 @@
     "start:localServer": "npx http-server -p 8080"
   },
   "dependencies": {
-    "@frankieone/one-sdk": "^1.9.35",
+    "@frankieone/one-sdk": "1.10.9-rc",
     "kill-port": "^2.0.1",
     "next": "16.4.2",
     "react": "^19",

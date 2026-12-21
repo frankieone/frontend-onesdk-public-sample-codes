@@ -13,7 +13,7 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
-    "@frankieone/one-sdk": "^1.9.35",
+    "@frankieone/one-sdk": "1.10.9-rc",
     "vue": "^3.5.47",
     "vue-router": "^4.4.0"
   },
