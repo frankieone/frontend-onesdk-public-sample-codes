@@ -7,3 +7,5 @@ minimumReleaseAgeExclude:
 # Build scripts: none are needed; every package below ships prebuilt binaries or only prints a banner.
 allowBuilds:
   'es5-ext': false
+overrides:
+  'flatted@<3.6.1': '^3.6.1'

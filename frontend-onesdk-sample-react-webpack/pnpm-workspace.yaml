@@ -8,6 +8,7 @@ minimumReleaseAgeExclude:
 # and run `npm install` rely on package.json's copy.
 overrides:
   'websocket-driver@<0.8.3': '^0.8.3'
+  'domutils@>=4.0.0 <4.1.0': '>=4.1.2 <5'
 # Build scripts: none are needed; every package below ships prebuilt binaries or only prints a banner.
 allowBuilds:
   'core-js': false
