@@ -6,3 +6,6 @@ minimumReleaseAgeExclude:
   - '@frankieone/*'
 # Flat node_modules, as with npm: the Android Gradle build reads paths like ../node_modules/@react-native/gradle-plugin.
 nodeLinker: hoisted
+overrides:
+  # Pulled in by the Expo CLI. Keep in step with package.json's copy, which npm users rely on.
+  'node-forge@<1.4.5': '^1.4.5'
