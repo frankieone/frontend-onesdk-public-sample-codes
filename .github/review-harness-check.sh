@@ -7,7 +7,7 @@
 # Usage: bash .github/review-harness-check.sh <pr-number>
 set -u
 
-PR="${1:-${PR_NUMBER:-}}"
+PR="${1:-${PR_NUMBER:-118}}"
 OUT="$(mktemp)"
 {
   echo "## Harness verification (FOB-350)"
