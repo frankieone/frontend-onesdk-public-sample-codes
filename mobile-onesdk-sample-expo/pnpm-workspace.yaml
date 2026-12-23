@@ -9,3 +9,5 @@ nodeLinker: hoisted
 overrides:
   # Pulled in by the Expo CLI. Keep in step with package.json's copy, which npm users rely on.
   'node-forge@<1.4.5': '^1.4.5'
+  # CVE-2026-124078, via the Expo CLI's xcode > simple-plist. ESM only, so it needs Node 22.12+ to be required.
+  'plist@<5.0.1': '^5.2.2'
