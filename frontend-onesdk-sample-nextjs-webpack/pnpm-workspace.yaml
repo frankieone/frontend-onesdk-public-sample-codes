@@ -8,6 +8,6 @@ minimumReleaseAgeExclude:
 allowBuilds:
   'es5-ext': false
 overrides:
-  # one-sdk 1.10.9-rc pins sanitize-html 2.18.1; keep >= 2.18.2 (GHSA-c66r-83j7-mw2j needs 2.19.0, eligible 23 Dec).
-  'sanitize-html@<2.18.2': '>=2.18.2 <3'
+  # one-sdk 1.10.9-rc pins sanitize-html 2.18.1; keep >= 2.19.0 (GHSA-c66r-83j7-mw2j).
+  'sanitize-html@<2.19.0': '>=2.19.0 <3'
   'flatted@<3.6.1': '^3.6.1'

@@ -7,8 +7,8 @@ minimumReleaseAgeExclude:
 # Keep in step with "overrides" in package.json: npm ignores this file, and customers who copy this sample
 # and run `npm install` rely on package.json's copy.
 overrides:
-  # one-sdk 1.10.9-rc pins sanitize-html 2.18.1; keep >= 2.18.2 (GHSA-c66r-83j7-mw2j needs 2.19.0, eligible 23 Dec).
-  'sanitize-html@<2.18.2': '>=2.18.2 <3'
+  # one-sdk 1.10.9-rc pins sanitize-html 2.18.1; keep >= 2.19.0 (GHSA-c66r-83j7-mw2j).
+  'sanitize-html@<2.19.0': '>=2.19.0 <3'
   # @angular/build 20 pins beasties 0.3.5 (css-select 6 -> domutils 3, GHSA-42h4-gpjh-8xhf); 0.5.x uses css-select 7 / domutils 4.
   'beasties@<0.5.5': '>=0.5.7 <0.6'
   'uuid@<11.1.1': '^11.1.1'
